@@ -47,7 +47,7 @@ A field with a format, such as a date, cannot hold a value in any other form. So
 For example, a register records the start of an interest as "1 November 2018 (approximately)":
 
 .. code-block:: json
-
+   
    {
      "statementPointerTarget": "/recordDetails/interests/0/startDate",
      "motivation": "transformation",
@@ -73,7 +73,7 @@ Where the field holds the value as published, and the publisher also provides it
 This is the approach described in :ref:`Representing alternative languages <languages>` for fields that have no place of their own for a translation.
 
 .. code-block:: json
-
+   
    {
      "statementPointerTarget": "/recordDetails/addresses/0/address",
      "motivation": "transformation",
@@ -102,7 +102,7 @@ Where the register publishes a notice about the report, the annotation MAY inste
 The ``description`` SHOULD NOT name the person who made the report, or repeat personal data that the register does not otherwise publish.
 
 .. code-block:: json
-
+   
    {
      "statementPointerTarget": "/recordDetails/interests/0/share",
      "motivation": "commenting",
@@ -124,7 +124,7 @@ If the record is corrected, the register SHOULD publish a new statement for the 
 * no 'commenting' annotation about the open report
 
 .. code-block:: json
-
+   
    {
      "statementPointerTarget": "/recordDetails/interests/0/share",
      "motivation": "correcting",
@@ -146,7 +146,7 @@ When two sources disagree
 A publisher that combines data from several sources may find that they disagree, for example on whether a company is still active. Where the publisher keeps both sources' statements, it SHOULD NOT change either value and SHOULD NOT use 'correcting', which means the value was changed. It MAY add an annotation with ``motivation`` 'commenting' to each statement, naming the other source and the value it gives.
 
 .. code-block:: json
-
+   
    {
      "statementPointerTarget": "/recordDetails/dissolutionDate",
      "motivation": "commenting",
