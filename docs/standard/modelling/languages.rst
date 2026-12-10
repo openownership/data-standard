@@ -1,3 +1,5 @@
+.. _languages:
+
 Representing alternative languages
 ==================================
 
@@ -23,3 +25,4 @@ In the annotation:
 
 * ``transformedContent`` MUST contain the transformed content
 
+See :ref:`using-annotations` for other uses of the 'transformation' motivation. 

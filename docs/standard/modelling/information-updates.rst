@@ -47,6 +47,8 @@ In either case, errors SHOULD be corrected by the issuing of new statements incl
 
 See the example in :any:`guidance-dates`.
 
+Where the correction follows a discrepancy report, see :ref:`using-annotations` for how to show the report while it is open and how to record the correction. 
+
 
 Redaction
 +++++++++
