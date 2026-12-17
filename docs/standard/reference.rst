@@ -370,6 +370,10 @@ Entity Type
 Entity Subtype
 +++++++++++++++++++++++
 
+``entityType.subtype`` is a closed codelist. Each code is valid only with particular values of ``entityType.type``. For example, a ``registeredEntity`` can only use ``other``, while an ``arrangement`` can use ``trust``, ``nomination``, or ``other``. The allowed combinations are in the entity record schema.
+
+A register's own name for the type, such as "Local Company", "private limited company", or "Aktiengesellschaft", is not a subtype code. Put that wording in ``entityType.details``.
+
 .. csv-table-no-translate::
    :header-rows: 1
    :class: codelist-table
