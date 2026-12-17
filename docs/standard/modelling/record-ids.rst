@@ -51,6 +51,15 @@ Note that:
 - the two statements about the same real world entity relate to two different declaring subjects, as shown by the different ``declarationSubject`` values.
 - the statement for ‘Beta Systems’ has been disclosed by Beta Systems itself, since the ``recordId`` value is also given as the ``declarationSubject``.
 
+Resolving the parties in a relationship
+---------------------------------------
+
+A relationship names its parties with ``recordId`` values. ``statementId`` identifies one published statement. A later statement about the same record has a new ``statementId`` and the same ``recordId``.
+
+Consumers MUST resolve ``subject`` and ``interestedParty`` by ``recordId``. They MUST NOT join those parties on ``statementId``.
+
+Examples and test data SHOULD include at least one statement whose ``statementId`` differs from its ``recordId``. A consumer that joins on ``statementId`` then fails in testing, instead of appearing to work on data where the two identifiers happen to be equal.
+
 
 
 
